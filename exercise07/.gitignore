@@ -1,0 +1,7 @@
+# Dados necessários são lidos diretamente do ZIP versionado.
+/original/K_Means_Method/
+/original/results/
+/original/.cache/
+
+# Exceção à regra global de PDFs: leitura indicada pelo laboratório.
+!/original/autosembpick.pdf

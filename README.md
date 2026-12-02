@@ -59,6 +59,12 @@ A estrutura geral segue o formato:
 │   ├── conda.yaml
 │   ├── src/
 │   └── original/
+├── exercise07/
+│   ├── README.md
+│   ├── exercise07.ipynb
+│   ├── conda.yaml
+│   ├── src/
+│   └── original/
 └── Presentation01/
     ├── README.md
     ├── swell_noise_ufrj.pdf
@@ -76,6 +82,7 @@ O README de cada atividade descreve seus materiais e orientações de consulta. 
 | [`exercise03`](./exercise03/) | Comparação de FCNN e SVM-RBF na identificação de refletores e filtragem de artefatos de migração em uma imagem sísmica, reproduzindo o laboratório dos capítulos 5 e 7 de *Machine Learning Methods in Geoscience*. |
 | [`exercise04`](./exercise04/) | Conversão do laboratório MATLAB CNN_lab para Python/PyTorch, com classificação binária e multiclasse em uma única execução, reutilização do picking manual, variação da arquitetura e comparação de 10 e 100 épocas. |
 | [`exercise06`](./exercise06/) | Conversão do laboratório CSC para NumPy/SciPy, com notebook executado, ADMM para treinamento e reconstrução, variações de tamanho/K/L1 e comparação visual com filtros CNN. |
+| [`exercise07`](./exercise07/) | Picking automático de semblance com K-means em NumPy/SciPy, notebook executado, comparação com/sem limiarização, escolha de K e análise de convergência e grupos vazios. |
 | [`Presentation01`](./Presentation01/) | Apresentação em dupla de artigo sobre aprendizado profundo para atenuação de ruído de swell em dados sísmicos marinhos, com o artigo e os slides em PDF. |
 
 Esta tabela será atualizada conforme novas atividades forem adicionadas ao repositório.

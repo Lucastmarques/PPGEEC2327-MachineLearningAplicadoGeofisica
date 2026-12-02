@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+<meta name="generator" content="http://www.nongnu.org/elyxer/"/>
+<meta name="create-date" content="2018-11-02"/>
+<link rel="stylesheet" href="lyx.css" type="text/css" media="all"/>
+<title>Automatic Semblance Picking using Clustering Algorithms</title>
+</head>
+<body>
+<div id="globalWrapper">
+<h1 class="title">
+Automatic Semblance Picking using Clustering Algorithms
+</h1>
+<div class="Unindented">
+<div class="center">
+by Yuqing Chen
+</div>
+
+</div>
+<div class="Indented">
+<div class="center">
+<img class="embedded" src="pick_result.png" alt="figure pick_result.png" style="max-width: 604px; max-height: 396px;"/>
+
+</div>
+
+</div>
+<div class="Indented">
+<div class="float">
+<a class="Label" name="Figure-1"> </a><div class="figure">
+<div class="caption">
+Figure 1 (a) The velocity spectrum and (b) the picked result. The red points indicate the central location of each cluster and the black line is the picked result.
+</div>
+
+</div>
+
+</div>
+
+</div>
+<div class="Indented">
+<div class="bigskip"> </div>
+</div>
+<div class="Paragraph">
+<a class="toc" name="toc-Paragraph-1"></a>0 Objective
+</div>
+<div class="Unindented">
+In this lab, we use the K-means clustering method to automatically pick the velocity spectrum.<div class="smallskip"> </div>
+</div>
+<div class="Paragraph">
+<a class="toc" name="toc-Paragraph-2"></a>1 Reading Materials
+</div>
+<div class="Unindented">
+Automatic picking paper <a class="URL" href="./autosembpick.pdf">autosembpick.pdf</a><div class="medskip"> </div>
+</div>
+<div class="Paragraph">
+<a class="toc" name="toc-Paragraph-3"></a>2 Prerequisties
+</div>
+<ul>
+<li>
+<b>Matlab<div class="smallskip"> </div></b>
+</li>
+
+</ul>
+<div class="Paragraph">
+<a class="toc" name="toc-Paragraph-4"></a>3 Procedure of the K-meas Method
+</div>
+<ol>
+<li>
+Set the number of clusters as K. 
+</li>
+<li>
+Place K points into space which represent the initial centroid of each cluster.
+</li>
+<li>
+Assign each data points to the cluster that has the closest centroid. 
+</li>
+<li>
+After all points have been assigned, re-compute the centroid of each cluster.
+</li>
+<li>
+Repeat step 3-4 until convergence has been reached.<div class="smallskip"> </div>
+</li>
+
+</ol>
+<div class="Paragraph">
+<a class="toc" name="toc-Paragraph-5"></a>4 How to Use the Lab
+</div>
+<div class="Unindented">
+Download the codes <a class="URL" href="./K_Means_Method.zip">K_Means_Method.zip</a> and unzip it. Change your Matlab working directory under this file so you may able to use all necessary sub-functions. The main function is K_mean_cluster.m, open it in the Matlab script and run. The comments in the program will help you understand the Lab.
+</div>
+<div class="Paragraph">
+<a class="toc" name="toc-Paragraph-6"></a>5 Theory of the K-means Method
+</div>
+<div class="Unindented">
+Let <span class="formula"><b>x</b> = <span class="symbol">{</span><i>x</i><sup>(<i>i</i>)</sup><span class="symbol">}</span>, <i>i</i> = 1, 2, ..., <i>N</i></span>be the set of N-dimensional feature vectors to be clustered into a set of K clusters, with the centroid points at <span class="formula"><b>C</b></span>. The misfit function is defined as
+</div>
+<div class="Indented">
+<div class="formula">
+<i>ϵ</i> = <span class="fraction"><span class="ignored">(</span><span class="numerator">1</span><span class="ignored">)/(</span><span class="denominator">2</span><span class="ignored">)</span></span><span class="limits"><sup class="limit"><i>K</i></sup><span class="limit">⎲</span><span class="limit">⎳</span><sub class="limit"><i>i</i> = 1</sub></span><span class="fraction"><span class="ignored">(</span><span class="numerator">1</span><span class="ignored">)/(</span><span class="denominator"><i>m</i><sub><i>i</i></sub></span><span class="ignored">)</span></span><span class="limits"><sup class="limit"><i>m</i><sub><i>i</i></sub></sup><span class="limit">⎲</span><span class="limit">⎳</span><sub class="limit"><i>j</i> = 1</sub></span><span class="symbol">∥</span><b> C</b><sub><i>i</i></sub> − <b>x</b><sub><i>ij</i></sub><span class="symbol">∥</span><sup>2</sup>, 
+</div>
+where K is the number of clusters and <span class="formula"><i>m</i><sub><i>i</i></sub></span>indicate the number of data points in the <span class="formula"><i>i</i><sup><span class="mathrm">th</span></sup></span>cluster. These cluster centroids can be iteratively updated by
+</div>
+<div class="Indented">
+<div class="formula">
+<b>C</b><span class="scripts"><sup class="script">(<i>k</i> + 1)</sup><sub class="script"><i>i</i></sub></span> = <i>C</i><span class="scripts"><sup class="script">(<i>k</i>)</sup><sub class="script"><i>i</i></sub></span> − <span class="fraction"><span class="ignored">(</span><span class="numerator">1</span><span class="ignored">)/(</span><span class="denominator"><i>m</i><span class="scripts"><sup class="script">(<i>k</i>)</sup><sub class="script"><i>i</i></sub></span></span><span class="ignored">)</span></span><span class="limits"><sup class="limit"><i>m</i><span class="scripts"><sup class="script">(<i>k</i>)</sup><sub class="script"><i>i</i></sub></span></sup><span class="limit">⎲</span><span class="limit">⎳</span><sub class="limit"><i>j</i> = 1</sub></span><span class="symbol">(</span><b> C</b><span class="scripts"><sup class="script">(<i>k</i>)</sup><sub class="script"><i>i</i></sub></span> − <b>x</b><span class="scripts"><sup class="script">(<i>k</i>)</sup><sub class="script"><i>ij</i></sub></span><span class="symbol">)</span>, 
+</div>
+
+</div>
+<div class="Indented">
+<div class="formula">
+<b>C</b><span class="scripts"><sup class="script">(<i>k</i> + 1)</sup><sub class="script"><i>i</i></sub></span> = <span class="fraction"><span class="ignored">(</span><span class="numerator">1</span><span class="ignored">)/(</span><span class="denominator"><i>m</i><span class="scripts"><sup class="script">(<i>k</i>)</sup><sub class="script"><i>i</i></sub></span></span><span class="ignored">)</span></span><span class="limits"><sup class="limit"><i>m</i><span class="scripts"><sup class="script"><i>k</i></sup><sub class="script"><i>i</i></sub></span></sup><span class="limit">⎲</span><span class="limit">⎳</span><sub class="limit"><i>j</i> = 1</sub></span><b> x</b><span class="scripts"><sup class="script">(<i>k</i>)</sup><sub class="script"><i>ij</i></sub></span>.
+</div>
+where the updated centroid <span class="formula"><b>C</b><span class="scripts"><sup class="script">(<i>k</i> + 1)</sup><sub class="script"><i>i</i></sub></span></span> is actually the averaged result of the data points in the <span class="formula"><i>i</i><sup><span class="mathrm">th</span></sup></span> cluster. 
+</div>
+<div class="Indented">
+<div class="smallskip"> </div>
+</div>
+<div class="Paragraph">
+<a class="toc" name="toc-Paragraph-7"></a>6 Questions
+</div>
+<ol>
+<li>
+comment the &ldquo;thresholding&rdquo; procedure in the program and re-run the program. How is the K-means method performs and why?
+</li>
+<li>
+How to choose the number of clusters?<div class="smallskip"> </div>
+</li>
+
+</ol>
+<div class="Paragraph">
+<a class="toc" name="toc-Paragraph-8"></a>6 PS
+</div>
+<div class="Unindented">
+Please let me know if there are any errors in this Lab, please contact: yuqing.chen@kaust.edu.sa
+</div>
+<div class="Indented">
+Regards, 
+</div>
+<div class="Indented">
+Yuqing Chen
+</div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,60 @@
+{
+  "retrieved_on": "2026-11-25",
+  "date_timezone": "America/Fortaleza",
+  "laboratory_url": "http://utam.gg.utah.edu/Classes/ML/LAB1/Chapter.Book.Cluster/Chapter.Cluster1/lab.html",
+  "html_snapshot": "HTML only; pick_result.png included; stylesheet not mirrored.",
+  "downloads": [
+    {
+      "path": "lab.html",
+      "bytes": 7685,
+      "sha256": "76b32da9fd0f561babf99600a87a60ef61b73606c3411fcbcd1b12847a37e12d",
+      "url": "http://utam.gg.utah.edu/Classes/ML/LAB1/Chapter.Book.Cluster/Chapter.Cluster1/lab.html"
+    },
+    {
+      "path": "K_Means_Method.zip",
+      "bytes": 4238938,
+      "sha256": "efbe8158eb8a5ebd1a17285ad1066821bb4641c15cd7bd9bdfb68691303c6eba",
+      "url": "http://utam.gg.utah.edu/Classes/ML/LAB1/Chapter.Book.Cluster/Chapter.Cluster1/K_Means_Method.zip"
+    },
+    {
+      "path": "autosembpick.pdf",
+      "bytes": 966061,
+      "sha256": "ca207a52ad7c61e55cf1d5251ba64eae45076fff1b512b007753ccc227261b8f",
+      "url": "http://utam.gg.utah.edu/Classes/ML/LAB1/Chapter.Book.Cluster/Chapter.Cluster1/autosembpick.pdf"
+    },
+    {
+      "path": "pick_result.png",
+      "bytes": 58315,
+      "sha256": "e1fea4e0c4fbf29ec50819bbab10ac78e09f8fef23e3788a59fbbf2f36822ea1",
+      "url": "http://utam.gg.utah.edu/Classes/ML/LAB1/Chapter.Book.Cluster/Chapter.Cluster1/pick_result.png"
+    }
+  ],
+  "archive": {
+    "path": "K_Means_Method.zip",
+    "crc_check": "passed",
+    "extracted_files": 3,
+    "entries": [
+      {
+        "path": "K_Means_Method/K_mean_cluster.m",
+        "archive_member": "K_mean_cluster.m",
+        "bytes": 4569,
+        "sha256": "9ab9ebdfc11f70e4cea37fc3962c894b3d814ee5bdd7ef734e3ad28821329f7a",
+        "matches_archive": true
+      },
+      {
+        "path": "K_Means_Method/pick_result.png",
+        "archive_member": "pick_result.png",
+        "bytes": 58119,
+        "sha256": "b37a493a3f1861b9cb8564a3a1481a912866408448c24c814cec1b07d68cebd5",
+        "matches_archive": true
+      },
+      {
+        "path": "K_Means_Method/vel_spec.bin775",
+        "archive_member": "vel_spec.bin775",
+        "bytes": 5366004,
+        "sha256": "7c77928289913d08b47e4d49a5ae2348b750bbc0765fac6bd52493fa6cfdda7e",
+        "matches_archive": true
+      }
+    ]
+  }
+}
